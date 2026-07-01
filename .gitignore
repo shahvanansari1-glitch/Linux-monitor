@@ -1,0 +1,18 @@
+# Logs
+logs/*.log
+logs/*.gz
+
+# Backups
+backups/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+
+# Environment
+.env
+venv/
